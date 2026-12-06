@@ -52,14 +52,3 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Hugo](https://img.shields.io/badge/Hugo-FF4088?style=flat-square&logo=hugo&logoColor=white)
-
----
-
-### ⚙️ GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/narceliodesa">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=narceliodesa&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Narcélio's GitHub Stats"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=narceliodesa&layout=compact&langs_count=8&theme=algolia" alt="Top Languages"/>
-  </a>
-</p>
